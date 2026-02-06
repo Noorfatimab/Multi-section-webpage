@@ -8,13 +8,15 @@ It demonstrates basic web layout and structure including:
 - A sidebar with extra information and a link  
 - A footer with copyright information  
 
-
+#View live
+- view the live webpage at https://noorfatimab.github.io/Multi-section-webpage/ 
 
 ## How to View
 
 1. Clone or download the repository  
 2. Open `index.html` in a web browser  
-3. You will see the full multi-section webpage with styled sections  
+3. You will see the full multi-section webpage with styled sections
+4. copy paste the link for the live webpage
 
 
 
